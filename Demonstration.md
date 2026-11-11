@@ -19,22 +19,22 @@ The application is deployed on Google App Engine and accessible through a public
 Live application: https://project-59f684a4-3dd5-437a-bf6.wl.r.appspot.com/
 
 Screenshot 1 — Before Image Upload
-<img width="2939" height="1673" alt="image" src="https://github.com/user-attachments/assets/1ba9986e-8c34-48fc-be99-bf6c2bf91116" />
 The user opens the deployed application in a web browser.
 
 The HTML form allows users to select an image from their computer and submit it for analysis by clicking Upload & Analyze.
 
-Insert screenshot of the image upload form here.
+<img width="1470" height="837" alt="Screenshot 2026-11-10 at 11 28 22" src="https://github.com/user-attachments/assets/d7d170ea-1cb0-45ea-8065-170a556f6521" />
+
+
+
 
 Screenshot 2 — After Image Analysis
-<img width="2919" height="1682" alt="image" src="https://github.com/user-attachments/assets/be729e4e-c583-4c44-8060-342790295ac7" />
-
 
 After the image is uploaded, the Express server sends it to Google Cloud Vision API for label detection.
 
 The application then displays the detected labels along with their confidence percentages.
 
-Insert screenshot showing the detected labels here.
+<img width="1460" height="841" alt="Screenshot 2026-11-10 at 11 28 37" src="https://github.com/user-attachments/assets/2a090371-99c1-4277-a5e5-76ad287aa6ae" />
 
 Example Detection Results
 
